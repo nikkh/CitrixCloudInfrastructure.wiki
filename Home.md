@@ -15,3 +15,7 @@ consider silent install of VDA stuff
 ** Definitely look into naming conventions for elements such as disks
 ** Reduce parameters by using string functions on the CIDR and IP Addresses for subnets.
 
+# some smaller things to do
+
+for ad machine - add user management features
+for vda machines - add desktop experience
