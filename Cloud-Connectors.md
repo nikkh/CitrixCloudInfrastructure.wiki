@@ -1,4 +1,4 @@
-A Citrix Cloud Connector is a Citrix component that is installed to facilitate the administration and control of Resource Locations from Citrix Cloud. To get an understanding of the role of [the Citrix Cloud Connector page](http://docs.citrix.com/en-us/workspace-cloud/what-is-a-workspace-cloud-connector.html)
+A Citrix Cloud Connector is a Citrix component that is installed to facilitate the administration and control of Resource Locations from Citrix Cloud. [This article provides a good overview of the role of the Citrix Cloud Connector](http://docs.citrix.com/en-us/workspace-cloud/what-is-a-workspace-cloud-connector.html)
 
 This template creates two windows servers in an availability group called ccAvailabilityGroup. The servers are suffixed -CC1 and -CC2.
 
