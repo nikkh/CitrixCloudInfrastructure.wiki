@@ -1,4 +1,4 @@
-Welcome to the CitrixCloudInfrastructure wiki!
+Welcome to the CitrixCloudInfrastructure wiki![[Architecture|Architecture]]
 
 Here's thinking out loud about where to go next:
 
