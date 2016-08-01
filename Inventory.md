@@ -1,5 +1,6 @@
 [[Storage Accounts|Storage Accounts]]  
 [[Virtual Networks|Virtual Networks]]  
+[[Cloud Connectors|Cloud Connectors]]
 
 ### Public IP Addresses
 ccpoc-JUMP-PIP  
