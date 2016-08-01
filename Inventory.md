@@ -1,5 +1,5 @@
 [[Storage Accounts|Storage Accounts]]  
-[[Virtual Networks|Virtual Networks]]  
+[[Virtual Network|Virtual Network]]  
 [[Cloud Connectors|Cloud Connectors]]
 
 [[Jump Box|Jump Box]]
