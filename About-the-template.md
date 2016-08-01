@@ -8,4 +8,4 @@ The parameters are:
 
 The parameters are exploded out (hopefully using sensible defaults) to deliver a virtual network with 3 subnets.  
 
-**The admin user that will be created is POCENVIRONMENTNAME && admin.** (e.g. ccpocadmin).  Read the full inventory of what will be created.
+**The admin user that will be created is POCENVIRONMENTNAME && admin.** (e.g. ccpocadmin).  Read the full [[inventory|inventory]] of what will be created.
