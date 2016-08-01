@@ -3,3 +3,5 @@ A Virtual Delivery Agent (VDA) is installed on each physical or virtual machine 
 XenApp and XenDesktop include VDAs for Windows server and desktop operating systems. VDAs for Windows server operating systems allow multiple users to connect to the server at one time. VDAs for Windows desktops allow only one user to connect to the desktop at a time.  
 
 This template creates two windows servers in an availability set called vdaAvailabilitySet. The servers are suffixed -VDA1 and -VDA2. These are VDA for windows server.  If you want to run Windows 10, then this is described in [[VDA for Windows 10 on Azure|VDA for Windows 10 on Azure]].
+
+You need to install the VDA Server agent on each server you want to play the role of a VDA Server. Install [Citrix Virtual Delivery Agent (VDA) 7.9](https://www.citrix.com/downloads/citrix-cloud/product-software/xenapp-and-xendesktop-service.html) with Machine Creation Services (MCS) on this virtual machine. Refer to [Configure VDAs](http://docs.citrix.com/en-us/workspace-cloud/apps-desktops-service/configure-vdas.html)for more information
