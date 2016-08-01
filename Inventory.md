@@ -1,1 +1,1 @@
-This will be the inventory page
+## This will be the inventory page
