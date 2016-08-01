@@ -1,4 +1,4 @@
-Welcome to the Citrix Cloud Infrastructure wiki!
+Welcome to the Citrix Cloud Infrastructure wiki!  In order to understand what tis template does and how to get up and running with your own Citrix Cloud POC, it is recommended that you read the following pages as a minimum:
 
 [[Architecture|Architecture]]
 
