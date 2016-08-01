@@ -1,7 +1,8 @@
 Welcome to the Citrix Cloud Infrastructure wiki!  In order to understand what tis template does and how to get up and running with your own Citrix Cloud POC, it is recommended that you read the following pages as a minimum:
 
-[[Architecture|Architecture]]
-[[Parameters|Parameters]]
+[[Architecture|Architecture]]  
+[[Parameters|Parameters]]  
+
 
 **Disclaimer!**
 This project is work in progress.  As the POC progresses some initial assumptions may be proved or disproved and the approach may change.  This is not a recommended architecture.
