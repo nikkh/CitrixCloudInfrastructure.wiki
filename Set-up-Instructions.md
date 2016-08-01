@@ -11,5 +11,6 @@ Follow these steps to create a working Citrix Cloud POC on Azure:
     Note: I renamed the my resource location to related to the Azure region where my infrastructure is deployed.  
     
     At this point you shuld also see that your resource domain (from your Azure resource location) is now available in Citrix Cloud:
+    
     ![azure domain accessible from citrix cloud](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/cc-idam-domain.png)
 1. test
