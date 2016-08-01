@@ -3,7 +3,7 @@ This template accepts just three parameters but creates a full virtual data cent
 The parameters are:  
 
 * POCENVIRONMENTNAME Forms the root for all naming for the environment (for example ccpoc)
-* ADMINPASSWORD Is the localdmin password for all machines, and the password for the domain admin
+* ADMINPASSWORD Is the local admin password for all machines, and the password for the domain admin
 * VIRTUALNETWORKADDRESSRANGE Is the CIDR /16 range for the virtual network
 
 The parameters are exploded out (hopefully using sensible defaults) to deliver a virtual network with 3 subnets.  
