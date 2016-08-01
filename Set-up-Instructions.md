@@ -9,3 +9,4 @@ Once you have installed the Citrix Cloud Connector software on both of your clou
 ![a resource location defined in citrix cloud](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/cc-resourcelocation.png)
 
 Note: I renamed the my resource location to related to the Azure region where my infrastructure is deployed.
+1. test
