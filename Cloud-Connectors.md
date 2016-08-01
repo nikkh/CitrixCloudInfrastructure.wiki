@@ -4,3 +4,5 @@ This template creates two windows servers in an availability set called ccAvaila
 
 **At present the cloud connector software must be installed manually on each machine.** [Installation instructions can be found here] (http://docs.citrix.com/en-us/workspace-cloud/what-is-a-workspace-cloud-connector/workspace-cloud-connector-technical-details.html).  This page will be useful to anyone thinking of extending the template to automatically install the cloud connector software as described in this [issue](https://github.com/nikkh/CitrixCloudInfrastructure/issues/3)
 
+**If you need to re-install the Citrix Cloud Connector, remove the old version first.  I tried to re-install over the top, and I got connectivity errors**
+
