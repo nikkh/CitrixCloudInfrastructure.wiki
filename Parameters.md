@@ -14,4 +14,4 @@ Read the full [[inventory|inventory]] of what will be created.
 
 You will also need to choose the subscription and resource group, and also accept the terms and conditions. All resources will be created in the location referenced by the resource group. 
 
-Note that the template is ** idempotent.  If you don't make manual changes to the created resources, then you can re-run the template after making changes and the updates will be reflected in the resources.
+Note that the template is **idempotent**.  If you don't make manual changes to the created resources, then you can re-run the template after making changes and the updates will be reflected in the resources.
