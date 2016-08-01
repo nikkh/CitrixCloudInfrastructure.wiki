@@ -11,4 +11,4 @@ This project is work in progress.  As the POC progresses some initial assumption
 
 ### Get Involved!
 
-I would like to  invite collaboration on this project! Please use normal GIT collaboration techniques to get involved, report issues and improve the templates.
+I would like to  invite collaboration on this project! Please use normal GIT collaboration techniques to discuss, report issues and improve the templates.
