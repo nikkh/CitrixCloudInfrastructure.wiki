@@ -1,6 +1,4 @@
-Create a Host Connection to Microsoft Azure Resource Manager
-Refer to the Create a Site and Connections and Resources articles for complete information about all pages in the wizards that create a site or connection. The following information covers only details specific to the Windows 10 on Azure Resource Manager VDI Preview connection. 
-Authenticate to Azure Resource Manager to create a new service principal
+## Authenticate to Azure Resource Manager to create a new service principal
 Before you start, make sure:
 •	You have a user account in your subscription’s Azure Active Directory tenant
 •	The Azure AD user account is also a co-administrator for the Azure subscription you want to use for provisioning resources
