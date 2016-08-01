@@ -14,4 +14,4 @@ Follow these steps to create a working Citrix Cloud POC on Azure:
     At this point you should also see that your resource domain (from your Azure resource location) is now available in Citrix Cloud:
     
     ![azure domain accessible from citrix cloud](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/cc-idam-domain.png)
-1. test
+1. Go to the Citrix Cloud XenApp and XenDesktop service admin page and [set up the service](https://apps.cloud.com/manage?ftu=xendesktop) **Nick: I am currently stuck at this point.  I am having problems with both mechanisms for authenticating to Azure and this has also regressed slightly so that it is not possible to start the studio at all at present.  I am talking to Citrix support to try to resolve and will update this page as soon as I have any information**
