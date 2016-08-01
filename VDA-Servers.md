@@ -1,1 +1,3 @@
-VDA Servers
+This template creates two windows servers in an availability group called ccAvailabilityGroup. The servers are suffixed -VDA1 and -VDA2.
+
+Note to Nick: I don't understand how the CDA Servers work... Would you ut them in an availability group? How about scalability or even autoscale?  One to research...
