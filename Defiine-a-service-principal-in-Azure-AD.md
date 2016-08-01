@@ -1,0 +1,1 @@
+Citrix Cloud supports dynamically creating a service principal at the time of connecting to an azure subscription and also reusing an existing principal. We'll be creating one upfront and re-using for connection.
