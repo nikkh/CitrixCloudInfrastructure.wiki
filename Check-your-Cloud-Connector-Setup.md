@@ -1,6 +1,6 @@
 Once you have installed the Citrix Cloud Connector software on both of your cloud connector VMs, you will have a new resource location defined in your Citrix cloud.
 
-    ![a resource location defined in citrix cloud](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/cc-resourcelocation.png)
+![a resource location defined in citrix cloud](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/cc-resourcelocation.png)
 
     Note: I renamed the my resource location to related to the Azure region where my infrastructure is deployed.  
     
