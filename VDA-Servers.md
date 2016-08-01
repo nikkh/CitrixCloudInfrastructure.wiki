@@ -3,5 +3,3 @@ A Virtual Delivery Agent (VDA) is installed on each physical or virtual machine 
 XenApp and XenDesktop include VDAs for Windows server and desktop operating systems. VDAs for Windows server operating systems allow multiple users to connect to the server at one time. VDAs for Windows desktops allow only one user to connect to the desktop at a time.  
 
 This template creates two windows servers in an availability set called vdaAvailabilitySet. The servers are suffixed -VDA1 and -VDA2. These are VDA for windows server.  If you want to run Windows 10, then this is described in [[VDA for Windows 10 on Azure|VDA for Windows 10 on Azure]].
-
-Note to Nick: I don't understand how the CDA Servers work... Would you put them in an availability set? How about scalability or even autoscale?  One to research...
