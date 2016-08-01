@@ -4,3 +4,8 @@ Follow these steps to create a working Citrix Cloud POC on Azure:
 1. Log onto the jump box (ccpoc\ccpocadmin) and test connectivity by RDP to the private IP Address of each of the other 5 servers.  
 1. If you haven't already done so, [watch this demo of Citrix Cloud](https://www.youtube.com/watch?v=88yLLw-XRKA) and [sign up for a Citrix trial](http://onboarding.cloud.com/?utm_medium=referral&utm_source=citrix.com&utm_campaign=cwc-citrix.com+-+wwwb0515cwc_testdrive_promo).  you can see the status of the request via the Citrix site.  Once your request has been approved...    
 1. Install the Citrix cloud connector software on each of the cloud connector boxes.  See [[Cloud Connectors|Cloud Connectors]]  for more details.
+Once you have installed the Citrix Cloud Connector software on both of your cloud connector VMs, you will have a new resource location defined in your Citrix cloud.
+
+![a resource location defined in citrix cloud](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/cc-resourcelocation.png)
+
+Note: I renamed the my resource location to related to the Azure region where my infrastructure is deployed.
