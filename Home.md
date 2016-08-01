@@ -2,7 +2,7 @@ Welcome to the Citrix Cloud Infrastructure wiki!  In order to understand what ti
 
 [[Architecture|Architecture]]  
 [[Parameters|Parameters]]  
-
+[[Inventory|Inventory]]  
 
 **Disclaimer!**
 This project is work in progress.  As the POC progresses some initial assumptions may be proved or disproved and the approach may change.  This is not a recommended architecture.
