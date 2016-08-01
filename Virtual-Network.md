@@ -4,5 +4,7 @@ The template creates single virtual network called ccpocVNet.  This is an isolat
 * cloudconnectorsubnet (x.x.1.0/24).  Contains the cloud connector boxes (ccpoc-CC1 and ccpoc-CC2) with dynamic IP addresses.  It is currently necessary to manually install the cloud connector software, but feel free to update the template to automate this using DSC...  
 * vdasubnet (x.x.2.0/24).  Contains the VDA Servers for the POC.  
 
+The [[Domain Controller|Domain Controller]] is the DNS Server for this Vnet.  
+
 The template doesn't yet define any [network security groups](https://azure.microsoft.com/en-gb/documentation/articles/virtual-networks-nsg/).  Feel free to add some :-)
 
