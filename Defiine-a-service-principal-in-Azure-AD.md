@@ -1,1 +1,3 @@
-Citrix Cloud supports dynamically creating a service principal at the time of connecting to an azure subscription and also reusing an existing principal. We'll be creating one upfront and re-using for connection.
+Citrix Cloud supports dynamically creating a service principal at the time of connecting to an azure subscription and also reusing an existing principal. We'll be creating one upfront and re-using for our connection.
+
+Logon to the [Azure Classic Portal](http://manage.windowsazure.com) and select to manage the active directory associated with the subscription where you ran the template to create your POC environment.
