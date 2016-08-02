@@ -1,2 +1,2 @@
-[[Inventory|Inventory]]
-[[Jump Box|Jump Box]]
+[[Inventory|Inventory]]  
+[[Jump Box|Jump Box]]  
