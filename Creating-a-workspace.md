@@ -8,7 +8,10 @@ In order to access your newly created Delivery Group you will need to add it to 
     
     ![Citrix Cloud Workspaces](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/ConfiguringYourWorkspaces02.png)
     
-1. Choose the plus sign to add a new workspace
+1. Choose the plus sign to add a new workspace.
+    ![Defining a Citrix Cloud Workspace](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/ConfiguringYourWorkspaces01.png)
+    
+
 
 
 
