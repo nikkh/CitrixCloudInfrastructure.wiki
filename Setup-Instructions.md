@@ -8,4 +8,5 @@ Follow these steps to create a working Citrix Cloud POC on Azure:
 1. [[Define a service principal in Azure AD|Define a service principal in Azure AD]].  This service principal will be used by Citrix Cloud to authenticate to your Azure subscription to access resources.
 1. Go to the [Citrix Cloud XenApp and XenDesktop service admin page](https://apps.cloud.com/manage?ftu=xendesktop) to configure the service.  See [[Configuring your XenDesktop Service|Configuring your XenDesktop Service]]
 1. test
+
 > Note: When preparing this demo it was quite common to experience a 10 minute wait after clicking on the 'Add connection and resources' ink, followed by an error message indicating a timeout.  At this time the only way to resolve this is to contact Citrix support.
