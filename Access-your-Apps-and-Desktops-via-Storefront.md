@@ -6,5 +6,7 @@ To use a cloud-hosted storefront, login to the POC jump box.  Your storefront UR
 
 ![Storefront Logon Screen](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/UsingStorefront02.png)
 
-Logon with one of the users that you defined as subscribers for the workspace.  I used ccpoc.local\ccpocadmin.
+Logon with one of the users that you defined as subscribers for the workspace.  I used ccpoc.local\ccpocadmin. Storefront then displays the services that are available to the current user:
+
+![storefront services](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/UsingStorefront03.png)
 
