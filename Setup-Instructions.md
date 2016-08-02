@@ -22,4 +22,4 @@ That's it! A fully functional Citrix Cloud POC using Microsoft Azure as a resour
 
 You can now [[Access your Apps and Desktops via Storefront|Access your Apps and Desktops via Storefront]].
 
- 
+![Citrix Storefront](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/UsingStorefront03.png) 
