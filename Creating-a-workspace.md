@@ -21,6 +21,8 @@ In order to access your newly created Delivery Group you will need to add it to 
 1. Select the subscribers tab. 
         
     ![Define Subscribers for your workplace](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/ConfiguringYourWorkspaces04.png)
+    
+1. Add users from your domain in azure as users of the workspace. I added ccpoc.local\ccpocadmin.  Then click 'publish'.
 
 
 
