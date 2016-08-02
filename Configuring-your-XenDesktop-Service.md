@@ -1,1 +1,1 @@
-test
+> Note: When preparing this demo it was quite common to experience a 10 minute wait after clicking on the 'Add connection and resources' ink, followed by an error message indicating a timeout.  At this time the only way to resolve this is to contact Citrix support.
