@@ -14,10 +14,10 @@ Follow these steps to create a working Citrix Cloud POC on Azure:
 
 1. In [Citrix Studio](https://apps.cloud.com/manage?ftu=xendesktop) configure a connection to your resource location.  See [[Configuring your XenDesktop Service|Configuring your XenDesktop Service]].
 
-1. In [Citrix Studio](https://apps.cloud.com/manage?ftu=xendesktop) add a new machine catalogue.  See [[Adding a machine catalogue|Adding a machine catalogue]].
+1. [[Add a machine catalogue|Adding a machine catalogue]].
 
-1.  In [Citrix Studio](https://apps.cloud.com/manage?ftu=xendesktop) create a new delivery group.  See [[Creating a delivery group|Creating a delivery group]].
+1.  [[Create a delivery group|Creating a delivery group]].
 
-1.  In [Citrix Cloud](https://apps.cloud.com/) configure your workspace.  See [[Creating a wworkspace|Creating a workspace]].
+1.  [[Create a workspace|Creating a workspace]].
  
 
