@@ -7,5 +7,8 @@ In order to access your newly created Delivery Group you will need to add it to 
 1. Logon to [Citrix Cloud] (https://citrix.cloud.com/workspaces).  You should see a screen similar to the ne below (although perhaps you wont have any workspaces already defined)
     
     ![Citrix Cloud Workspaces](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/ConfiguringYourWorkspaces02.png)
+    
+1. Choose the plus sign to add a new workspace
+
 
 
