@@ -3,3 +3,7 @@ This step establishes a connection between Citrix Cloud and your subscription.  
 In [Citrix Studio](https://apps.cloud.com/manage?ftu=xendesktop), in the left pane, select citrix studio -> configuration -> hosting. In the action pane on the right, select 'add connection and resources'.
 
 ![first create connection screen](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/AddConnection01.png)
+
+On this screen select Connection Type as Microsoft Azure (for Azure Resource Manager).  Also supply your subscription id, and a name for this connection (e.g. ccpoc connection).  Click 'next'.
+
+![second create connection screen](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/AddConnection02.png)
