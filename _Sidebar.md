@@ -1,2 +1,3 @@
-[[Inventory|Inventory]]  
-[[Jump Box|Jump Box]]  
+[[Home|Home]]  
+[[Architecture|Architecture]]  
+[[Setup Instructions|Setup Instructions]]  
