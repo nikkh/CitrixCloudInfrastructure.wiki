@@ -1,8 +1,8 @@
 Welcome to the Citrix Cloud Infrastructure wiki!  
 
-The CitrixCloudInfrastructure project aims to get you up and running with your own Citrix Cloud POC, using Microsoft Azure, within two hours.
+The CitrixCloudInfrastructure project aims to get you up and running with your own [Citrix Cloud](https://www.citrix.com/products/citrix-cloud/) POC, using Microsoft Azure, within two hours.
 
-In order to understand what this template does and how to get up and running with your own [Citrix Cloud](https://www.citrix.com/products/citrix-cloud/) POC, it is recommended that you read the following pages as a minimum:
+In order to understand what this template does it is recommended that you read the following pages as a minimum:
 
 * [[Architecture|Architecture]]  
 * [[Parameters|Parameters]]  
