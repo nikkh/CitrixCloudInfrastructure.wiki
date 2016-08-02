@@ -14,5 +14,10 @@ In order to access your newly created Delivery Group you will need to add it to 
     
     Choose the Apps and Desktop services from the Delivery Group you created.  When you are happy with your services select 'Create Workspace' in the top right.
 
+1. Add a new subscriber to the workspace. Click on your newly created workspace.  You should see the services that are available in that workspace.
+    
+    ![Define Subscribers for your workplace](https://github.com/nikkh/CitrixCloudInfrastructure/blob/master/CitrixCloudInfrastructure/assets/ConfiguringYourWorkspaces03.png)
+
+
 
 
