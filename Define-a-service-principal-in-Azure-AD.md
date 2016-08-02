@@ -10,11 +10,11 @@ In the resultant wizard name your application (something like CitrixCloud), spec
 
 Make a note of the client id. In the keys section, choose a duration (e.g. 1 year), then choose 'Save'.  Make a note of the key value.
 
+Switch to the [Azure Portal](https://portal.azure.com).  Select your subscription. Click the access icon.  On the resultant users blade, click 'add'.  Select the role 'Owner' ('Contributor' should also work).  On the resultant 'Add Users' blade search for the application name you created earlier (e.g. CitrixCloud) and select that to add the user to the role.
+
 When authenticating using this service principal you will need to know 4 key pieces of information:
 
 1. Subscription Id
 1. Tenant Id
 1. Client Id
 1. Key Value
-
-Switch to the [Azure Portal](https://portal.azure.com).  Select your subscription. Click the access icon.  On the resultant users blade, click 'add'.  Select the role 'Owner' ('Contributor' should also work).  On the resultant 'Add Users' blade search for the application name you created earlier (e.g. CitrixCloud) and select that to add the user to the role.
