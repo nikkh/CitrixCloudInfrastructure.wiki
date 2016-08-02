@@ -6,6 +6,6 @@ Follow these steps to create a working Citrix Cloud POC on Azure:
 1. Install the VDA connector on each of the VDA Servers. See [[VDA Servers|VDA Servers]] for more details. 
 1. Install the Citrix cloud connector software on each of the cloud connector boxes.  See [[Cloud Connectors|Cloud Connectors]]  for more details. You can [[Check your Cloud Connector setup|Check your Cloud Connector Setup]].
 1. [[Define a service principal in Azure AD|Define a service principal in Azure AD]].  This service principal will be used by Citrix Cloud to authenticate to your Azure subscription to access resources.
-1. Go to the [Citrix Cloud XenApp and XenDesktop service admin page](https://apps.cloud.com/manage?ftu=xendesktop) to configure the service.  See [[Configuring your XenDesktop Service|Configuring your XenDesktop Service]]
-1. test
+1. In [Citrix Studio](https://apps.cloud.com/manage?ftu=xendesktop) configure a connection to your resource location.  See [[Configuring your XenDesktop Service|Configuring your XenDesktop Service]]
+1. In [Citrix Studio](https://apps.cloud.com/manage?ftu=xendesktop) add a new machine catalogue.  See [[Adding a machine catalogue|[Adding a machine catalogue]]
 
